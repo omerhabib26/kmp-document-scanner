@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sync error and offline — phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Instrument Sans',system-ui,-apple-system,sans-serif;background:#F4F4F1;color:#171A18}
+button,input,select{font:inherit;color:inherit}
+a{color:#14584A}a:hover{color:#0E4136}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F4F1; display: flex; flex-direction: column; padding: 56px 0 20px; overflow: hidden;">
+
+  <div style="display: flex; align-items: center; gap: 4px; padding: 0 12px 0 8px; flex-shrink: 0;">
+    <a href="Settings.dc.html" aria-label="Back to documents" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 14px; color: #171A18; text-decoration: none;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></a>
+    <span style="font-size: 15px; font-weight: 500;">Settings</span>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 9px; margin: 12px 20px 0; padding: 11px 14px; background: #EDEFE9; border-radius: 12px; flex-shrink: 0;">
+    <span aria-hidden="true" style="display: flex; color: #565D58;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2.5 9.2a15 15 0 0 1 19 0M5.6 12.6a10 10 0 0 1 12.8 0M8.7 16a5.5 5.5 0 0 1 6.6 0"/><circle cx="12" cy="19.4" r="1.1" fill="currentColor" stroke="none"/><path d="m3 3 18 18"/></svg></span>
+    <span style="font-size: 13px; color: #4A514C;">You’re offline. Scanning still works.</span>
+  </div>
+
+  <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 20px 20px 0; flex-shrink: 0;">
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6E756F;">Google Drive sync</span>
+    <span style="font-size: 12px; color: #8A4A2F;">Paused</span>
+  </div>
+
+  <div style="margin: 10px 20px 0; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 16px; overflow: hidden; flex-shrink: 0;">
+    <div style="display: flex; align-items: center; gap: 12px; padding: 14px 16px;">
+      <span aria-hidden="true" style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; background: #E4EFE9; color: #14584A; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600;">O</span>
+      <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1; min-width: 0;">
+        <span style="font-size: 15px; font-weight: 500;">[ACCOUNT NAME]</span>
+        <span style="font-size: 12.5px; color: #565D58; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">[account@example.com]</span>
+      </span>
+      <button type="button" style="flex-shrink: 0; height: 40px; padding: 0 14px; border: 1px solid #C9CFC7; border-radius: 12px; background: transparent; color: #171A18; font-size: 13.5px; font-weight: 500; cursor: pointer;">Disconnect</button>
+    </div>
+    <div style="height: 1px; background: #E2E5DF;"></div>
+    <label style="display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 16px; cursor: pointer;">
+      <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0;">
+        <span style="font-size: 15px; font-weight: 500;">Sync document library</span>
+        <span style="font-size: 12.5px; line-height: 1.4; color: #565D58;">Waiting for a connection</span>
+      </span>
+      <span style="position: relative; flex-shrink: 0; width: 52px; height: 32px; border-radius: 16px; background: #14584A; display: flex; align-items: center;">
+        <span aria-hidden="true" style="position: absolute; right: 3px; width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF;"></span>
+        <input type="checkbox" checked style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer;">
+      </span>
+    </label>
+    <div style="height: 1px; background: #E2E5DF;"></div>
+    <label style="display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 16px; cursor: pointer;">
+      <span style="display: flex; align-items: center; gap: 9px; min-width: 0;">
+        <span aria-hidden="true" style="display: flex; color: #565D58;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2.5 9.2a15 15 0 0 1 19 0M5.6 12.6a10 10 0 0 1 12.8 0M8.7 16a5.5 5.5 0 0 1 6.6 0"/><circle cx="12" cy="19.4" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+        <span style="font-size: 15px; font-weight: 500;">Sync on Wi-Fi only</span>
+      </span>
+      <span style="position: relative; flex-shrink: 0; width: 52px; height: 32px; border-radius: 16px; background: #14584A; display: flex; align-items: center;">
+        <span aria-hidden="true" style="position: absolute; right: 3px; width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF;"></span>
+        <input type="checkbox" checked style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer;">
+      </span>
+    </label>
+  </div>
+
+  <div style="margin: 12px 20px 0; padding: 14px 16px; background: #FBF0E6; border: 1px solid #EBD7C2; border-radius: 14px; flex-shrink: 0;">
+    <div style="display: flex; align-items: flex-start; gap: 10px;">
+      <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #8A4A2F;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></svg></span>
+      <span style="display: flex; flex-direction: column; gap: 4px;">
+        <span style="font-size: 14.5px; font-weight: 600; color: #7A4228;">Sync paused — no connection</span>
+        <span style="font-size: 12.5px; line-height: 1.45; color: #6B4E39;">2 documents are waiting. They’ll upload automatically when you’re back on Wi-Fi.</span>
+      </span>
+    </div>
+    <div style="display: flex; gap: 8px; margin-top: 13px;">
+      <button type="button" style="flex-grow: 1; height: 46px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #D9BFA4; border-radius: 13px; background: #FFFFFF; color: #5F3A22; font-size: 14px; font-weight: 600; cursor: pointer;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-13.7-5L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 13.7 5L20 16"/><path d="M20 20.5V16h-4.5"/></svg>
+        Try again
+      </button>
+      <button type="button" style="flex-grow: 1; height: 46px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 13px; background: transparent; color: #5F3A22; font-size: 14px; font-weight: 500; cursor: pointer;">What failed?</button>
+    </div>
+  </div>
+
+  <p style="margin: 0; padding: 12px 20px 0; font-size: 12.5px; color: #6E756F; flex-shrink: 0;">Last successful sync: yesterday, 18:40</p>
+
+  <div style="flex-grow: 1; min-height: 12px;"></div>
+
+  <div style="padding: 0 20px; flex-shrink: 0;">
+    <div style="display: flex; align-items: flex-start; gap: 9px; padding: 14px; border: 1px solid #E2E5DF; border-radius: 14px; background: #FFFFFF;">
+      <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #8A6A2F;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 21 19.5H3z"/><path d="M12 10v4M12 17v.3"/></svg></span>
+      <span style="font-size: 12.5px; line-height: 1.5; color: #4A514C;">Documents live only in the app. Export or sync anything important before you uninstall <span style="color: #8A6A2F; font-weight: 500;">[APP NAME]</span>.</span>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Confirm Drive sync — phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Instrument Sans',system-ui,-apple-system,sans-serif;background:#F4F4F1;color:#171A18}
+button,input,select{font:inherit;color:inherit}
+a{color:#14584A}a:hover{color:#0E4136}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F4F1; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; position: relative;">
+
+  <div aria-hidden="true" style="position: absolute; inset: 0; padding: 56px 20px 0; display: flex; flex-direction: column; gap: 14px;">
+    <div style="height: 20px; width: 40%; border-radius: 6px; background: #E7EAE4;"></div>
+    <div style="height: 48px; border-radius: 14px; background: #EAECE6;"></div>
+    <div style="height: 60px; border-radius: 14px; background: #EAECE6;"></div>
+    <div style="height: 20px; width: 50%; border-radius: 6px; background: #E7EAE4;"></div>
+    <div style="height: 120px; border-radius: 16px; background: #EAECE6;"></div>
+  </div>
+
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(15,18,16,0.46);"></div>
+
+  <div role="dialog" aria-label="Turn on Google Drive sync" style="position: relative; background: #FFFFFF; border-radius: 26px 26px 0 0; padding: 12px 22px 26px; display: flex; flex-direction: column; box-shadow: 0 -12px 40px rgba(0,0,0,0.18);">
+
+    <div aria-hidden="true" style="width: 40px; height: 4px; border-radius: 2px; background: #D7DBD4; align-self: center; margin-bottom: 20px;"></div>
+
+    <span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 16px; background: #E4EFE9; display: flex; align-items: center; justify-content: center; color: #14584A; margin-bottom: 16px;">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 19a4.7 4.7 0 0 1 .4-9.4A6.2 6.2 0 0 1 19 11.3 3.9 3.9 0 0 1 18.3 19z"/><path d="M12 16.5v-6M9.5 12.8 12 10.3l2.5 2.5"/></svg>
+    </span>
+
+    <h2 style="margin: 0 0 8px; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #171A18;">Turn on Drive sync?</h2>
+    <p style="margin: 0 0 18px; font-size: 14.5px; line-height: 1.5; color: #4A514C; text-wrap: pretty;">Sync is optional. Before you turn it on, here is what changes.</p>
+
+    <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 22px;">
+
+      <div style="display: flex; align-items: flex-start; gap: 11px;">
+        <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #14584A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+        <span style="font-size: 14px; line-height: 1.45; color: #2C312D;">Your existing documents <strong style="font-weight: 600;">and every new scan</strong> are copied to your Google Drive.</span>
+      </div>
+
+      <div style="display: flex; align-items: flex-start; gap: 11px;">
+        <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #14584A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+        <span style="font-size: 14px; line-height: 1.45; color: #2C312D;">Local documents stay hidden from your Gallery and Files.</span>
+      </div>
+
+      <div style="display: flex; align-items: flex-start; gap: 11px;">
+        <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #8A6A2F;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></svg></span>
+        <span style="font-size: 14px; line-height: 1.45; color: #2C312D;">The synced copies live in your Drive account, where Google’s terms and your Drive sharing settings apply.</span>
+      </div>
+
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 10px;">
+      <button type="button" style="display: flex; align-items: center; justify-content: center; height: 56px; background: #14584A; border: 0; color: #FFFFFF; border-radius: 16px; font-size: 16px; font-weight: 600; cursor: pointer;">Turn on sync</button>
+      <button type="button" style="display: flex; align-items: center; justify-content: center; height: 52px; background: transparent; border: 1px solid #C9CFC7; color: #171A18; border-radius: 16px; font-size: 15px; font-weight: 500; cursor: pointer;">Not now</button>
+    </div>
+
+    <p style="margin: 14px 0 0; text-align: center; font-size: 12px; line-height: 1.45; color: #6E756F;">You can turn sync off at any time. Copies already in Drive stay there until you remove them.</p>
+
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

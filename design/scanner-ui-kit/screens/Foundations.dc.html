@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Foundations — colour, type, spacing</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Instrument Sans',system-ui,-apple-system,sans-serif;background:#F4F4F1;color:#171A18}
+button,input,select{font:inherit;color:inherit}
+a{color:#14584A}a:hover{color:#0E4136}
+</style>
+</helmet>
+<div style="width: 1240px; height: 900px; box-sizing: border-box; background: #F4F4F1; padding: 52px 56px; display: flex; flex-direction: column; gap: 28px; overflow: hidden;">
+
+  <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-shrink: 0;">
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <h1 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1; color: #171A18;">Foundations</h1>
+      <p style="margin: 0; font-size: 14px; color: #565D58;">Shared tokens for Android and iOS. Values are literal; wire them to Compose Multiplatform theme objects.</p>
+    </div>
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8B918C;">Document scanner · v1</span>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; flex-shrink: 0;">
+
+    <div style="background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 18px; padding: 22px;">
+      <span style="display: block; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E756F; margin-bottom: 16px;">Light theme</span>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #F4F4F1; border: 1px solid #E2E5DF;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Ground</span>
+          <span style="font-size: 11.5px; color: #565D58;">#F4F4F1</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E5DF;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Surface</span>
+          <span style="font-size: 11.5px; color: #565D58;">#FFFFFF</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #EDEFE9; border: 1px solid #E2E5DF;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Sunken</span>
+          <span style="font-size: 11.5px; color: #565D58;">#EDEFE9</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #E2E5DF;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Line</span>
+          <span style="font-size: 11.5px; color: #565D58;">#E2E5DF</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #171A18;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Ink</span>
+          <span style="font-size: 11.5px; color: #565D58;">#171A18</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #565D58;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Ink muted</span>
+          <span style="font-size: 11.5px; color: #565D58;">#565D58</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #14584A;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Accent</span>
+          <span style="font-size: 11.5px; color: #565D58;">#14584A</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #E4EFE9; border: 1px solid #D3E3DA;"></div>
+          <span style="font-size: 12.5px; font-weight: 600;">Accent soft</span>
+          <span style="font-size: 11.5px; color: #565D58;">#E4EFE9</span>
+        </div>
+      </div>
+      <p style="margin: 16px 0 0; font-size: 12px; line-height: 1.5; color: #6E756F;">One accent only. Warning <span style="color: #8A6A2F; font-weight: 600;">#8A6A2F</span> and error <span style="color: #8A4A2F; font-weight: 600;">#8A4A2F</span> are status colours, never actions.</p>
+    </div>
+
+    <div style="background: #101312; border: 1px solid #2F3633; border-radius: 18px; padding: 22px;">
+      <span style="display: block; font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #939A94; margin-bottom: 16px;">Dark theme</span>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #101312; border: 1px solid #2F3633;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Ground</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#101312</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #1B1F1D; border: 1px solid #2F3633;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Surface</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#1B1F1D</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #262C29; border: 1px solid #2F3633;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Raised</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#262C29</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #2F3633;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Line</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#2F3633</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #ECEFEA;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Ink</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#ECEFEA</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #A6ADA7;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Ink muted</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#A6ADA7</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #93D8C0;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Accent</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#93D8C0</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <div style="height: 56px; border-radius: 12px; background: #17302A; border: 1px solid #23453B;"></div>
+          <span style="font-size: 12.5px; font-weight: 600; color: #ECEFEA;">Accent soft</span>
+          <span style="font-size: 11.5px; color: #A6ADA7;">#17302A</span>
+        </div>
+      </div>
+      <p style="margin: 16px 0 0; font-size: 12px; line-height: 1.5; color: #939A94;">Accent and ink swap roles in dark: text on the accent is <span style="color: #93D8C0; font-weight: 600;">#06251D</span>. Scanned pages stay light on both themes.</p>
+    </div>
+
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; flex-grow: 1; min-height: 0;">
+
+    <div style="background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 16px; overflow: hidden;">
+      <span style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E756F;">Typography</span>
+      <div style="display: flex; align-items: baseline; gap: 20px;">
+        <span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; line-height: 1; color: #171A18;">Documents</span>
+        <span style="font-size: 12px; color: #6E756F;">Instrument Serif 34 / 1.05 — screen titles, document names</span>
+      </div>
+      <div style="height: 1px; background: #EDEFE9;"></div>
+      <div style="display: flex; flex-direction: column; gap: 11px;">
+        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px;">
+          <span style="font-size: 16px; font-weight: 600;">Scan document</span>
+          <span style="font-size: 11.5px; color: #6E756F;">Sans 16 / 600 — primary buttons</span>
+        </div>
+        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px;">
+          <span style="font-size: 15px; font-weight: 500;">Rental agreement</span>
+          <span style="font-size: 11.5px; color: #6E756F;">Sans 15 / 500 — list and card titles</span>
+        </div>
+        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px;">
+          <span style="font-size: 15px;">Exporting saves a copy outside the app.</span>
+          <span style="font-size: 11.5px; color: #6E756F;">Sans 15 / 400 — body</span>
+        </div>
+        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px;">
+          <span style="font-size: 13px; color: #565D58;">3 pages · Today</span>
+          <span style="font-size: 11.5px; color: #6E756F;">Sans 13 — meta, captions</span>
+        </div>
+        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px;">
+          <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6E756F;">Google Drive sync</span>
+          <span style="font-size: 11.5px; color: #6E756F;">Sans 12 / 600 caps — section labels</span>
+        </div>
+      </div>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #6E756F;">Fallbacks: Georgia for the serif, the platform UI face for the sans, so Android and iOS degrade to close metrics.</p>
+    </div>
+
+    <div style="background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 16px; overflow: hidden;">
+      <span style="font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E756F;">Metrics</span>
+
+      <div style="display: flex; flex-direction: column; gap: 9px;">
+        <span style="font-size: 13px; font-weight: 600;">Spacing — 4 px base</span>
+        <div style="display: flex; align-items: flex-end; gap: 8px;">
+          <span style="width: 4px; height: 22px; background: #CFD5CD; border-radius: 2px;"></span>
+          <span style="width: 8px; height: 22px; background: #CFD5CD; border-radius: 2px;"></span>
+          <span style="width: 12px; height: 22px; background: #CFD5CD; border-radius: 2px;"></span>
+          <span style="width: 16px; height: 22px; background: #CFD5CD; border-radius: 2px;"></span>
+          <span style="width: 20px; height: 22px; background: #14584A; border-radius: 2px;"></span>
+          <span style="width: 24px; height: 22px; background: #CFD5CD; border-radius: 2px;"></span>
+          <span style="font-size: 11.5px; color: #6E756F;">20 px screen gutter</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 9px;">
+        <span style="font-size: 13px; font-weight: 600;">Radii</span>
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="width: 44px; height: 34px; border: 1px solid #C9CFC7; border-radius: 10px;"></span>
+          <span style="width: 44px; height: 34px; border: 1px solid #C9CFC7; border-radius: 13px;"></span>
+          <span style="width: 44px; height: 34px; border: 1px solid #C9CFC7; border-radius: 16px;"></span>
+          <span style="width: 44px; height: 34px; border: 1px solid #C9CFC7; border-radius: 26px;"></span>
+          <span style="font-size: 11.5px; color: #6E756F;">10 / 13 / 16 / 26</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 9px;">
+        <span style="font-size: 13px; font-weight: 600;">Touch targets</span>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="width: 44px; height: 44px; border: 1px dashed #14584A; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #14584A;">44</span>
+          <span style="width: 56px; height: 56px; border: 1px dashed #14584A; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #14584A;">56</span>
+          <span style="font-size: 11.5px; line-height: 1.5; color: #6E756F;">44 minimum for every control; 56 for primary actions and the shutter’s 78.</span>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 9px;">
+        <span style="font-size: 13px; font-weight: 600;">Icons</span>
+        <div style="display: flex; align-items: center; gap: 14px; color: #171A18;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M4 12h16"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 2v15.5H22M2 6.5h15.5V22"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 1 0-2 6"/><path d="M20.5 4.5v6h-6"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.6"/><circle cx="9" cy="10" r="1.7"/><path d="m4.5 17 4.8-4.3 3.9 3.5 3.1-2.5 4.2 3.4"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8.5 7.5 12 4l3.5 3.5"/><path d="M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 19a4.7 4.7 0 0 1 .4-9.4A6.2 6.2 0 0 1 19 11.3 3.9 3.9 0 0 1 18.3 19z"/></svg>
+        </div>
+        <p style="margin: 0; font-size: 11.5px; line-height: 1.5; color: #6E756F;">1.7 px stroke, round caps, 22 px in bars and 19 px inline. Icon-only controls always carry a label for screen readers.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1240,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

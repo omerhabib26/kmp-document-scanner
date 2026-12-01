@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Settings, Drive not connected — phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Instrument Sans',system-ui,-apple-system,sans-serif;background:#F4F4F1;color:#171A18}
+button,input,select{font:inherit;color:inherit}
+a{color:#14584A}a:hover{color:#0E4136}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F4F1; display: flex; flex-direction: column; padding: 56px 0 20px; overflow: hidden;">
+
+  <div style="display: flex; align-items: center; gap: 4px; padding: 0 12px 0 8px; flex-shrink: 0;">
+    <a href="Library.dc.html" aria-label="Back to documents" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 14px; color: #171A18; text-decoration: none;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></a>
+    <span style="font-size: 15px; font-weight: 500;">Settings</span>
+  </div>
+
+  <div style="padding: 14px 20px 0; flex-shrink: 0;">
+    <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6E756F; margin-bottom: 9px;">Appearance</span>
+    <div style="display: flex; background: #E7EAE4; border: 1px solid #E2E5DF; border-radius: 14px;">
+      <button type="button" aria-pressed="true" style="flex-grow: 1; height: 48px; border: 1px solid #E2E5DF; border-radius: 13px; background: #FFFFFF; color: #171A18; font-size: 14px; font-weight: 600; cursor: pointer;">System</button>
+      <button type="button" aria-pressed="false" style="flex-grow: 1; height: 48px; border: 0; border-radius: 13px; background: transparent; color: #565D58; font-size: 14px; font-weight: 500; cursor: pointer;">Light</button>
+      <button type="button" aria-pressed="false" style="flex-grow: 1; height: 48px; border: 0; border-radius: 13px; background: transparent; color: #565D58; font-size: 14px; font-weight: 500; cursor: pointer;">Dark</button>
+    </div>
+  </div>
+
+  <div style="padding: 20px 20px 0; flex-shrink: 0;">
+    <span style="display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6E756F; margin-bottom: 9px;">Export</span>
+    <button type="button" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; height: 60px; padding: 0 16px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px; cursor: pointer; text-align: left;">
+      <span style="display: flex; flex-direction: column; gap: 2px;">
+        <span style="font-size: 15px; font-weight: 500; color: #171A18;">Default export quality</span>
+        <span style="font-size: 12.5px; color: #565D58;">Used for new exports</span>
+      </span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 14px; color: #565D58;">Standard
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <div style="padding: 22px 20px 0; flex-shrink: 0;">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 9px;">
+      <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6E756F;">Google Drive sync</span>
+      <span style="font-size: 12px; color: #6E756F;">Optional · off</span>
+    </div>
+
+    <div style="background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 16px; padding: 16px;">
+      <div style="display: flex; align-items: center; gap: 13px;">
+        <span aria-hidden="true" style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 13px; background: #EDEFE9; display: flex; align-items: center; justify-content: center; color: #565D58;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 19a4.7 4.7 0 0 1 .4-9.4A6.2 6.2 0 0 1 19 11.3 3.9 3.9 0 0 1 18.3 19z"/></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 3px;">
+          <span style="font-size: 15px; font-weight: 500;">No account connected</span>
+          <span style="font-size: 12.5px; color: #565D58;">The app works fully offline without it.</span>
+        </span>
+      </div>
+      <button type="button" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 50px; margin-top: 14px; background: #14584A; border: 0; color: #FFFFFF; border-radius: 14px; font-size: 15px; font-weight: 600; cursor: pointer;">Connect Google account</button>
+    </div>
+
+    <div style="display: flex; align-items: flex-start; gap: 9px; margin-top: 12px; padding: 13px 14px; background: #EDEFE9; border-radius: 13px;">
+      <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #14584A;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+      <span style="font-size: 12.5px; line-height: 1.5; color: #4A514C;">With sync off, scans stay inside the app. They don’t appear in your Gallery or Files until you export or share them.</span>
+    </div>
+  </div>
+
+  <div style="flex-grow: 1; min-height: 14px;"></div>
+
+  <div style="padding: 0 20px; flex-shrink: 0;">
+    <div style="display: flex; align-items: flex-start; gap: 9px; padding: 14px; border: 1px solid #E2E5DF; border-radius: 14px; background: #FFFFFF;">
+      <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #8A6A2F;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 21 19.5H3z"/><path d="M12 10v4M12 17v.3"/></svg></span>
+      <span style="font-size: 12.5px; line-height: 1.5; color: #4A514C;">Documents live only in the app. Export or sync anything important before you uninstall <span style="color: #8A6A2F; font-weight: 500;">[APP NAME]</span>.</span>
+    </div>
+  </div>
+
+  <div style="padding: 12px 20px 0; flex-shrink: 0;">
+    <button type="button" style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 52px; padding: 0 16px; background: transparent; border: 0; cursor: pointer; text-align: left;">
+      <span style="font-size: 15px; color: #171A18;">About <span style="color: #6E756F;">[APP NAME]</span></span>
+      <span aria-hidden="true" style="display: flex; color: #8B918C;"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></span>
+    </button>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

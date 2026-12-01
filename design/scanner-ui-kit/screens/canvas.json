@@ -1,0 +1,101 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-09-22T09:00:00Z" },
+  "title": "Document Scanner — mobile UI",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "designSystems": [],
+  "boards": {
+    "Library.dc.html": { "x": 0, "y": 0, "w": 390, "h": 844, "title": "1 · Library (grid)", "is_interactive": true, "radius": 28 },
+    "LibraryList.dc.html": { "x": 470, "y": 0, "w": 390, "h": 844, "title": "1b · Library (list + search)", "is_interactive": true, "radius": 28 },
+    "LibraryEmpty.dc.html": { "x": 940, "y": 0, "w": 390, "h": 844, "title": "1c · Library (empty)", "is_interactive": true, "radius": 28 },
+    "Capture.dc.html": { "x": 1410, "y": 0, "w": 390, "h": 844, "title": "2 · Capture", "is_interactive": true, "radius": 28 },
+    "Corners.dc.html": { "x": 1880, "y": 0, "w": 390, "h": 844, "title": "3 · Adjust corners", "is_interactive": true, "radius": 28 },
+    "Adjust.dc.html": { "x": 2350, "y": 0, "w": 390, "h": 844, "title": "4 · Adjust appearance", "is_interactive": true, "radius": 28 },
+    "Document.dc.html": { "x": 2820, "y": 0, "w": 390, "h": 844, "title": "5 · Saved document", "is_interactive": true, "radius": 28 },
+    "Export.dc.html": { "x": 3290, "y": 0, "w": 390, "h": 844, "title": "6 · Export or share", "is_interactive": true, "radius": 28 },
+    "Settings.dc.html": { "x": 3760, "y": 0, "w": 390, "h": 844, "title": "7 · Settings (sync off)", "is_interactive": true, "radius": 28 },
+
+    "LibraryDark.dc.html": { "x": 0, "y": 1164, "w": 390, "h": 844, "title": "Library · dark", "is_interactive": true, "radius": 28 },
+    "AdjustDark.dc.html": { "x": 470, "y": 1164, "w": 390, "h": 844, "title": "Adjust appearance · dark", "is_interactive": true, "radius": 28 },
+    "DocumentDark.dc.html": { "x": 940, "y": 1164, "w": 390, "h": 844, "title": "Saved document · dark", "is_interactive": true, "radius": 28 },
+    "ExportDark.dc.html": { "x": 1410, "y": 1164, "w": 390, "h": 844, "title": "Export or share · dark", "is_interactive": true, "radius": 28 },
+    "SettingsDark.dc.html": { "x": 1880, "y": 1164, "w": 390, "h": 844, "title": "Settings · connected, syncing", "is_interactive": true, "radius": 28 },
+
+    "StatePermission.dc.html": { "x": 0, "y": 2328, "w": 390, "h": 844, "title": "Permission denied", "is_interactive": true, "radius": 28 },
+    "StateProcessing.dc.html": { "x": 470, "y": 2328, "w": 390, "h": 844, "title": "Loading · applying scan", "radius": 28 },
+    "StateLibraryLoading.dc.html": { "x": 940, "y": 2328, "w": 390, "h": 844, "title": "Loading · library skeleton", "is_interactive": true, "radius": 28 },
+    "StateSyncConsent.dc.html": { "x": 1410, "y": 2328, "w": 390, "h": 844, "title": "Confirm before sync", "radius": 28 },
+    "StateSyncError.dc.html": { "x": 1880, "y": 2328, "w": 390, "h": 844, "title": "Offline · sync paused, error", "is_interactive": true, "radius": 28 },
+
+    "Foundations.dc.html": { "x": 0, "y": 3492, "w": 1240, "h": 900, "title": "Foundations", "radius": 20 },
+    "Components.dc.html": { "x": 1320, "y": 3492, "w": 1240, "h": 1260, "title": "Components", "radius": 20 },
+
+    "TabletLibrary.dc.html": { "x": 0, "y": 5072, "w": 1194, "h": 834, "title": "Tablet · library + preview (landscape)", "is_interactive": true, "radius": 24 },
+    "TabletDocument.dc.html": { "x": 1274, "y": 5072, "w": 1194, "h": 834, "title": "Tablet · saved document (landscape)", "is_interactive": true, "radius": 24 },
+    "TabletEditor.dc.html": { "x": 2548, "y": 5072, "w": 1194, "h": 834, "title": "Tablet · scan editor (landscape)", "is_interactive": true, "radius": 24 },
+    "TabletPortrait.dc.html": { "x": 3822, "y": 5072, "w": 834, "h": 1194, "title": "Tablet · library (portrait, dark)", "is_interactive": true, "radius": 24 }
+  },
+  "order": [
+    "Library.dc.html",
+    "LibraryList.dc.html",
+    "LibraryEmpty.dc.html",
+    "Capture.dc.html",
+    "Corners.dc.html",
+    "Adjust.dc.html",
+    "Document.dc.html",
+    "Export.dc.html",
+    "Settings.dc.html",
+    "LibraryDark.dc.html",
+    "AdjustDark.dc.html",
+    "DocumentDark.dc.html",
+    "ExportDark.dc.html",
+    "SettingsDark.dc.html",
+    "StatePermission.dc.html",
+    "StateProcessing.dc.html",
+    "StateLibraryLoading.dc.html",
+    "StateSyncConsent.dc.html",
+    "StateSyncError.dc.html",
+    "Foundations.dc.html",
+    "Components.dc.html",
+    "TabletLibrary.dc.html",
+    "TabletDocument.dc.html",
+    "TabletEditor.dc.html",
+    "TabletPortrait.dc.html"
+  ],
+  "notes": {
+    "rowPhoneLight": { "x": 0, "y": -240, "text": "Phone · light · primary flow", "kind": "title1", "maxW": 4150 },
+    "rowPhoneDark": { "x": 0, "y": 924, "text": "Phone · dark", "kind": "title1", "maxW": 2270 },
+    "rowStates": { "x": 0, "y": 2088, "text": "States · loading, permission, consent, error", "kind": "title1", "maxW": 2270 },
+    "rowSystem": { "x": 0, "y": 3252, "text": "Design system", "kind": "title1", "maxW": 2560 },
+    "rowTablet": { "x": 0, "y": 4832, "text": "Tablet · Android tablets and iPad", "kind": "title1", "maxW": 4656 },
+    "noteFlows": {
+      "x": 2350,
+      "y": 1164,
+      "w": 420,
+      "fill": "green",
+      "text": "Two flows, one destination.\n\nCamera: Library → Capture → Adjust corners → Apply scan → Adjust appearance → Saved document → Export or share.\n\nGallery: the photo icon on Capture opens the system picker; the chosen photo re-enters at Adjust corners. Everything after that is identical."
+    },
+    "noteCorners": {
+      "x": 2820,
+      "y": 1164,
+      "w": 420,
+      "fill": "gray",
+      "text": "Adjust corners — the secondary button is source-dependent: “Retake photo” when the page came from the camera, “Choose another photo” when it came from the gallery picker. The primary action is always “Apply scan”."
+    },
+    "noteAds": {
+      "x": 2350,
+      "y": 2328,
+      "w": 420,
+      "fill": "gray",
+      "text": "One ad slot only: the bottom of the library, under a hairline rule and 16 px below the Scan button so a mis-tap cannot reach it. It is labelled and keeps its height while the library loads, so nothing shifts under the thumb. No ads in capture, editing, the document, export or settings."
+    },
+    "noteTablet": {
+      "x": 4736,
+      "y": 5072,
+      "w": 420,
+      "fill": "gray",
+      "text": "Tablets get a persistent side nav and a second pane, not a stretched phone layout: library beside a preview, page rail beside the page, editing controls beside the page. Same features and the same words on every platform; portrait drops the preview pane and widens the grid."
+    }
+  }
+}

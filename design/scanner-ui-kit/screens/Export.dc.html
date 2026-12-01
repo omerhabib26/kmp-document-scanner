@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Export or share — phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Instrument Sans',system-ui,-apple-system,sans-serif;background:#F4F4F1;color:#171A18}
+button,input,select{font:inherit;color:inherit}
+a{color:#14584A}a:hover{color:#0E4136}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F4F4F1; display: flex; flex-direction: column; padding: 56px 0 20px; overflow: hidden;">
+
+  <div style="display: flex; align-items: center; gap: 4px; padding: 0 12px 0 8px; flex-shrink: 0;">
+    <a href="Document.dc.html" aria-label="Back to document" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 14px; color: #171A18; text-decoration: none;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></a>
+    <span style="font-size: 15px; font-weight: 500;">Export or share</span>
+  </div>
+
+  <div style="padding: 14px 20px 0; flex-shrink: 0;">
+    <label for="filename" style="display: block; font-size: 12.5px; font-weight: 500; color: #565D58; margin-bottom: 7px;">File name</label>
+    <div style="display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 14px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px;">
+      <input id="filename" value="Project notes" style="flex-grow: 1; min-width: 0; border: 0; background: transparent; outline: none; font-size: 16px; color: #171A18;">
+      <span style="font-size: 15px; color: #8B918C;">.pdf</span>
+    </div>
+  </div>
+
+  <div style="padding: 18px 20px 0; flex-shrink: 0;">
+    <span style="display: block; font-size: 12.5px; font-weight: 500; color: #565D58; margin-bottom: 7px;">Format</span>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+      <button type="button" aria-pressed="true" style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 13px 14px; background: #E4EFE9; border: 2px solid #14584A; border-radius: 14px; text-align: left; cursor: pointer;">
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; color: #0E4136;">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v5h5"/><path d="M6.5 3H14l5 5v12.5a.5.5 0 0 1-.5.5h-12a.5.5 0 0 1-.5-.5v-17a.5.5 0 0 1 .5-.5z"/></svg>
+          PDF
+        </span>
+        <span style="font-size: 12px; color: #3C5B50;">One file, all 3 pages</span>
+      </button>
+      <button type="button" aria-pressed="false" style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 13px 14px; background: #FFFFFF; border: 2px solid #E2E5DF; border-radius: 14px; text-align: left; cursor: pointer;">
+        <span style="display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 600; color: #171A18;">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.6"/><circle cx="9" cy="10" r="1.7"/><path d="m4.5 17 4.8-4.3 3.9 3.5 3.1-2.5 4.2 3.4"/></svg>
+          JPEG
+        </span>
+        <span style="font-size: 12px; color: #565D58;">3 images</span>
+      </button>
+    </div>
+  </div>
+
+  <div style="padding: 18px 20px 0; flex-shrink: 0;">
+    <span style="display: block; font-size: 12.5px; font-weight: 500; color: #565D58; margin-bottom: 7px;">Quality</span>
+    <div style="display: flex; background: #E7EAE4; border: 1px solid #E2E5DF; border-radius: 14px; padding: 0;">
+      <button type="button" aria-pressed="false" style="flex-grow: 1; height: 48px; border: 0; border-radius: 13px; background: transparent; color: #565D58; font-size: 14px; font-weight: 500; cursor: pointer;">Small</button>
+      <button type="button" aria-pressed="true" style="flex-grow: 1; height: 48px; border: 1px solid #E2E5DF; border-radius: 13px; background: #FFFFFF; color: #171A18; font-size: 14px; font-weight: 600; cursor: pointer;">Standard</button>
+      <button type="button" aria-pressed="false" style="flex-grow: 1; height: 48px; border: 0; border-radius: 13px; background: transparent; color: #565D58; font-size: 14px; font-weight: 500; cursor: pointer;">High</button>
+    </div>
+  </div>
+
+  <div style="display: flex; align-items: center; gap: 13px; margin: 18px 20px 0; padding: 14px; background: #FFFFFF; border: 1px solid #E2E5DF; border-radius: 14px; flex-shrink: 0;">
+    <span aria-hidden="true" style="width: 44px; height: 54px; flex-shrink: 0; background: #F4F4F1; border: 1px solid #E2E5DF; border-radius: 6px; display: flex; flex-direction: column; gap: 3px; padding: 7px 6px;">
+      <span style="height: 3px; width: 62%; background: #23261F; border-radius: 1px;"></span>
+      <span style="height: 2px; background: #C6CBC2; border-radius: 1px;"></span>
+      <span style="height: 2px; background: #C6CBC2; border-radius: 1px;"></span>
+      <span style="height: 2px; width: 70%; background: #C6CBC2; border-radius: 1px;"></span>
+    </span>
+    <span style="display: flex; flex-direction: column; gap: 3px;">
+      <span style="font-size: 15px; font-weight: 500;">Project notes.pdf</span>
+      <span style="font-size: 12.5px; color: #565D58;">3 pages · PDF · about 1.4 MB</span>
+    </span>
+  </div>
+
+  <div style="flex-grow: 1; min-height: 12px;"></div>
+
+  <div style="display: flex; align-items: flex-start; gap: 9px; margin: 0 20px 0; padding: 13px 14px; background: #EDEFE9; border-radius: 13px; flex-shrink: 0;">
+    <span aria-hidden="true" style="display: flex; flex-shrink: 0; margin-top: 1px; color: #14584A;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.4"/></svg></span>
+    <span style="font-size: 12.5px; line-height: 1.5; color: #4A514C;">Exporting saves a copy outside the app, where other apps can reach it. The original stays in your private library.</span>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; padding: 16px 20px 0; flex-shrink: 0;">
+    <button type="button" style="display: flex; align-items: center; justify-content: center; gap: 10px; height: 56px; background: #14584A; border: 0; color: #FFFFFF; border-radius: 16px; font-size: 16px; font-weight: 600; cursor: pointer;">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M8 11.5l4 4 4-4M5 19.5h14"/></svg>
+      Save to device
+    </button>
+    <button type="button" style="display: flex; align-items: center; justify-content: center; gap: 10px; height: 56px; background: #FFFFFF; border: 1px solid #C9CFC7; color: #171A18; border-radius: 16px; font-size: 16px; font-weight: 600; cursor: pointer;">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15.5V4M8.5 7.5 12 4l3.5 3.5"/><path d="M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>
+      Share
+    </button>
+    <p style="margin: 2px 0 0; text-align: center; font-size: 12px; color: #6E756F;">Opens your device’s save and share options.</p>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
